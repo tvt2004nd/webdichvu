@@ -29,13 +29,15 @@ const data = [
         id: 12,
         label: "Quần áo Nữ",
         url: "/shop#women-clothes",
-        description: "Các quý cô, phong cách và gu thẩm mỹ của bạn rất quan trọng đối với chúng tôi",
+        description:
+          "Các quý cô, phong cách và gu thẩm mỹ của bạn rất quan trọng đối với chúng tôi",
       },
       {
         id: 13,
         label: "Quần áo trẻ em",
         url: "/shop#kids-clothes",
-        description: "Phù hợp với mọi lứa tuổi, với những gam màu tươi vui và đẹp mắt",
+        description:
+          "Phù hợp với mọi lứa tuổi, với những gam màu tươi vui và đẹp mắt",
       },
       {
         id: 14,
@@ -59,7 +61,7 @@ const data = [
     url: "/shop#on-sale",
     children: [],
   },
-  
+
   {
     id: 4,
     type: "MenuItem",
@@ -77,10 +79,7 @@ const TopNavbar = () => {
           <div className={styles.mobileMenu}>
             <ResTopNavbar data={data} />
           </div>
-          <Link
-            to="/"
-            className={cn([integralCF.className, styles.logo])}
-          >
+          <Link to="/" className={cn([integralCF.className, styles.logo])}>
             TEEZ.LO
           </Link>
         </div>
@@ -124,7 +123,8 @@ const TopNavbar = () => {
             />
           </Link>
           <CartBtn />
-          <Link to="/#signin" className={styles.userLink}>
+          {/* BẤM VÀO USER → ĐI TỚI TRANG LOGIN */}
+          <Link to="/login" className={styles.userLink}>
             <img
               src="/icons/user.svg"
               alt="user"
@@ -138,4 +138,3 @@ const TopNavbar = () => {
 };
 
 export default TopNavbar;
-

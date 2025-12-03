@@ -1,0 +1,173 @@
+/* ===========================
+   AUTH PAGE WRAPPER (NO GLOBAL)
+   =========================== */
+.auth-page {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(135deg, #e3edff, #f8e8ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ===========================
+   MAIN AUTH CONTAINER
+   =========================== */
+.auth-container {
+  width: 900px;
+  height: 550px;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.7s ease;
+}
+
+/* ===========================
+   LEFT FORM SIDE
+   =========================== */
+.auth-form-pane {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.auth-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 25px;
+}
+
+/* INPUT FIELD */
+.auth-input {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  font-size: 16px;
+  background: #fafafa;
+}
+
+.auth-input:focus {
+  border-color: #7b61ff;
+  box-shadow: 0 0 0 3px rgba(123, 97, 255, 0.25);
+  outline: none;
+}
+
+/* BUTTON */
+.auth-btn {
+  width: 100%;
+  background: #7b61ff;
+  color: white;
+  padding: 15px;
+  font-size: 17px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  transition: 0.25s;
+  margin-top: 10px;
+}
+
+.auth-btn:hover {
+  background: #6a52f8;
+  transform: translateY(-2px);
+}
+
+/* ERROR & SUCCESS */
+.auth-error {
+  color: #ff3b3b;
+  margin-bottom: 10px;
+}
+
+.auth-success {
+  color: #2ecc71;
+  margin-bottom: 10px;
+}
+
+/* FOOTER LINKS */
+.auth-links {
+  margin-top: 20px;
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-links span {
+  color: #6a52f8;
+  cursor: pointer;
+}
+
+.auth-links span:hover {
+  text-decoration: underline;
+}
+
+/* ===========================
+   RIGHT WELCOME SIDE
+   =========================== */
+.auth-welcome {
+  flex: 1;
+  background: url("./image/welcome2.jpg") center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 40px;
+  color: white;
+  position: relative;
+}
+
+.auth-welcome::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+}
+
+.auth-welcome-title {
+  font-size: 34px;
+  font-weight: bold;
+  position: relative;
+  z-index: 1;
+}
+
+.auth-welcome-sub {
+  margin-top: 10px;
+  font-size: 18px;
+  opacity: 0.9;
+  position: relative;
+  z-index: 1;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 880px) {
+  .auth-container {
+    flex-direction: column;
+    width: 95%;
+    height: auto;
+  }
+
+  .auth-welcome {
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}
